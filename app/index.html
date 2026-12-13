@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Assistive document reader</title><link rel="stylesheet" href="/style.css"></head>
+<body><header><h1>Assistive document reader</h1><span id="mode" role="status">Reader closed</span></header>
+<main><aside><h2>Documents</h2><div id="choices"></div><label for="file">Add a local PDF</label><input id="file" type="file" accept="application/pdf,.pdf">
+<h2>Eye tracking</h2><button id="camera">Calibrate webcam</button><button id="stopCamera">Stop camera</button><p id="visionStatus" role="status">Camera off. Select a document using the keyboard or a pointer.</p><video id="video" playsinline muted hidden></video></aside>
+<section aria-label="Reader"><div class="toolbar"><button id="advance" disabled>Simulate EEG advance</button><button id="back" disabled>Back one page</button><button id="pause" disabled>Pause</button></div>
+<article><p id="position"></p><h2 id="title">Open a document</h2><div id="content">Choose a practice document or open a PDF from your computer.</div></article>
+<p id="status" role="status">Practice mode uses conventional controls in place of EMG and EEG hardware.</p><details><summary>Session events</summary><ol id="events"></ol></details></section></main>
+<div id="dot" hidden aria-label="Calibration point"></div><div id="cursor" hidden></div><script type="module" src="/main.ts"></script></body></html>

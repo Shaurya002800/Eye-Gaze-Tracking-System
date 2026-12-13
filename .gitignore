@@ -1,0 +1,12 @@
+node_modules/
+dist/
+research/.venv/
+__pycache__/
+public/vendor/
+public/models/
+data/public/*
+!data/public/README.md
+data/private/
+data/exports/
+.DS_Store
+.env

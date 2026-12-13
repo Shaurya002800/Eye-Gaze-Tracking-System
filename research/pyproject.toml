@@ -1,0 +1,12 @@
+[project]
+name = "assistive-reader-research"
+version = "0.1.0"
+description = "Offline signal inspection and later lab acquisition for the three-input reader"
+requires-python = ">=3.11,<3.13"
+dependencies = ["mne>=1.8,<2", "numpy>=1.26,<3", "scipy>=1.12,<2", "scikit-learn>=1.4,<2", "edfio>=0.4,<1"]
+
+[project.optional-dependencies]
+lab = ["pylsl>=1.16,<2"]
+
+[tool.uv]
+package = false
